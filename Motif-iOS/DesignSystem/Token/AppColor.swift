@@ -19,6 +19,7 @@ enum AppColor {
     }
     
     enum Brand {
+        static let black = UIColor(resource: .Brand.black)
         static let blue = UIColor(resource: .Brand.blue)
         static let lavender = UIColor(resource: .Brand.lavender)
         static let mint = UIColor(resource: .Brand.mint)
